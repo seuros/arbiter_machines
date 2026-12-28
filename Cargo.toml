@@ -9,7 +9,7 @@ magnus = { version = "0.9.3", default-features = false }
 rb-sys = { version = "0.9.130", default-features = false, features = ["stable-api-compiled-fallback"] }
 [workspace.package]
 edition = "2024"
-rust-version = "1.99"
+rust-version = "1.100.1"
 license = "MIT"
 [workspace.lints.rust]
 unsafe_code = "deny"

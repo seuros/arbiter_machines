@@ -131,8 +131,9 @@ fn priority(random: &mut XorShift64, bound: u64) -> u32 {
 }
 
 fn agrees(arbiter: &Arbiter<TASKS, RESOURCES>, model: &Model) {
-    for resource in 0..RESOURCES {
-        assert_eq!(arbiter.owner(resource), model.owners[resource]);
+    assert_eq!(model.owners.len(), RESOURCES);
+    for (resource, &owner) in model.owners.iter().enumerate() {
+        assert_eq!(arbiter.owner(resource), owner);
     }
     for task in 0..TASKS {
         assert_eq!(arbiter.waiting_on(task), model.waiting[task]);
