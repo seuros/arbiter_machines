@@ -2,6 +2,7 @@
 
 require 'bundler/gem_tasks'
 require 'minitest/test_task'
+require 'shellwords'
 require 'rb_sys/extensiontask'
 
 Minitest::TestTask.create(:minitest) do |task|
@@ -34,7 +35,9 @@ if ENV.key?('RUBY_TARGET')
 end
 
 desc 'Compile and run Ruby boundary tests'
-task test: %i[compile minitest]
+task test: :compile do
+  sh 'padded_cell', *Shellwords.split(ENV.fetch('TESTOPTS', ''))
+end
 namespace :native do
   desc 'Compile release native extension'
   task build: ['rb_sys:env:release', 'compile']
