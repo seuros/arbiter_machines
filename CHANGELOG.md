@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.5](https://github.com/seuros/arbiter_machines/compare/arbiter_machines/v0.3.4...arbiter_machines/v0.3.5) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([44795d6](https://github.com/seuros/arbiter_machines/commit/44795d69b393e3e50419e8bd598e61c6f53621e2))
+
 ## [0.3.4](https://github.com/seuros/arbiter_machines/compare/arbiter_machines/v0.3.3...arbiter_machines/v0.3.4) (2026-11-16)
 
 
